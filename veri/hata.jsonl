@@ -7732,3 +7732,8 @@
 {"zaman":"2026-12-23T19:28:16.764Z","kaynak":"opet_ankara","hata":"fiyat bulunamadi"}
 {"zaman":"2026-12-23T19:28:16.764Z","kaynak":"opet_izmir","hata":"fiyat bulunamadi"}
 {"zaman":"2026-12-23T19:28:18.671Z","kaynak":"sozcu_ekonomi","hata":"HTTP 404"}
+{"zaman":"2026-12-23T23:49:25.950Z","kaynak":"opet_istanbul_avrupa","hata":"fiyat bulunamadi"}
+{"zaman":"2026-12-23T23:49:25.950Z","kaynak":"opet_istanbul_anadolu","hata":"fiyat bulunamadi"}
+{"zaman":"2026-12-23T23:49:25.950Z","kaynak":"opet_ankara","hata":"fiyat bulunamadi"}
+{"zaman":"2026-12-23T23:49:25.950Z","kaynak":"opet_izmir","hata":"fiyat bulunamadi"}
+{"zaman":"2026-12-23T23:49:27.669Z","kaynak":"sozcu_ekonomi","hata":"HTTP 404"}
