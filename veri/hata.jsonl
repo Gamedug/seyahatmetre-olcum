@@ -7922,3 +7922,8 @@
 {"zaman":"2026-12-31T12:28:30.250Z","kaynak":"opet_ankara","hata":"HTTP 403"}
 {"zaman":"2026-12-31T12:28:30.250Z","kaynak":"opet_izmir","hata":"HTTP 403"}
 {"zaman":"2026-12-31T12:28:36.802Z","kaynak":"sozcu_ekonomi","hata":"HTTP 404"}
+{"zaman":"2026-12-31T20:25:07.109Z","kaynak":"opet_istanbul_avrupa","hata":"HTTP 403"}
+{"zaman":"2026-12-31T20:25:07.109Z","kaynak":"opet_istanbul_anadolu","hata":"HTTP 403"}
+{"zaman":"2026-12-31T20:25:07.109Z","kaynak":"opet_ankara","hata":"HTTP 403"}
+{"zaman":"2026-12-31T20:25:07.109Z","kaynak":"opet_izmir","hata":"HTTP 403"}
+{"zaman":"2026-12-31T20:25:13.424Z","kaynak":"sozcu_ekonomi","hata":"HTTP 404"}
